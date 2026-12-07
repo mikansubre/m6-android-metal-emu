@@ -1,0 +1,8 @@
+logs/
+*.log
+*.png
+*.json
+*.so
+.DS_Store
+metal-ui/GakuMasMetalUI
+metal-ui/*.o
